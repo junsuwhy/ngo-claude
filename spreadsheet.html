@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>整理報名表和問卷之前，先過紅黃綠燈｜NGO × Claude 實務入門</title>
+<meta name="description" content="共餐節辦完，186 筆報名表和 93 份問卷等著整理。先分清楚哪些資料能交給 Claude、哪些要先處理、哪些根本不放，再動手清理、統計和歸類。">
+<meta property="og:title" content="整理報名表和問卷之前，先過紅黃綠燈｜NGO × Claude 實務入門">
+<meta property="og:description" content="共餐節辦完，186 筆報名表和 93 份問卷等著整理。先分清楚哪些資料能交給 Claude、哪些要先處理、哪些根本不放，再動手清理、統計和歸類。">
+<meta property="og:url" content="https://junsuwhy.github.io/ngo-claude/spreadsheet.html">
+<meta property="og:image" content="https://junsuwhy.github.io/ngo-claude/assets/img/ch04.webp">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=2026-12-23">
+</head>
+<body>
+<a class="skip" href="#main">跳到內文</a>
+<header class="topbar">
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="sidebar">☰ 章節</button>
+  <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="9" fill="#b44a26"/><path d="M9 21.5c0-5.2 3.1-9 7-9s7 3.8 7 9" fill="none" stroke="#faf5ea" stroke-width="2.4" stroke-linecap="round"/><circle cx="16" cy="10" r="2.6" fill="#e2ae3a"/></svg><span>NGO × Claude 實務入門</span><small>從第一個任務開始</small></a>
+  <span class="spacer"></span>
+  <span class="crumb">案例 4　報名表與問卷：先過燈號</span>
+</header>
+<div class="progress" aria-hidden="true"></div>
+<div class="layout">
+  <nav class="sidebar" id="sidebar" aria-label="章節">
+<h2>開始</h2><ul class="nav-list">
+<li><a href="index.html"><span class="n">·</span><span>首頁</span></a>
+</li>
+<li><a href="start.html"><span class="n">0</span><span>十五分鐘準備好</span></a>
+</li>
+</ul>
+<h2>實務案例</h2><ul class="nav-list">
+<li><a href="meeting-notes.html"><span class="n">1</span><span>把會議變成紀錄與待辦</span></a>
+</li>
+<li><a href="posts.html"><span class="n">2</span><span>一份底稿，四種貼文</span></a>
+</li>
+<li><a href="grant.html"><span class="n">3</span><span>讀簡章、寫申請書</span></a>
+</li>
+<li><a href="spreadsheet.html" aria-current="page"><span class="n">4</span><span>報名表與問卷：先過燈號</span></a>
+<ul class="nav-sub">
+<li><a href="#s1">步驟 1 拖進去之前，先問三個問題</a></li>
+<li><a href="#s2">步驟 2 在自己電腦上去識別化</a></li>
+<li><a href="#s3">步驟 3 先健檢，一個值都不要改</a></li>
+<li><a href="#s4">步驟 4 照同意的規則清理，再分析</a></li>
+<li><a href="#s5">步驟 5 開放題：先定類別，再逐列標記</a></li>
+<li><a href="#s6">步驟 6 交出去之前，抽驗</a></li>
+<li><a href="#s7">柏翰的訪談紀錄：換一個做法</a></li>
+<li><a href="#s8">別的組織怎麼做</a></li>
+<li><a href="#s9">這一章帶走什麼</a></li>
+<li><a href="#s10">資料來源</a></li>
+</ul>
+</li>
+<li><a href="report-thanks.html"><span class="n">5</span><span>結案報告與感謝信</span></a>
+</li>
+<li><a href="research.html"><span class="n">6</span><span>查資料：每個來源都點開</span></a>
+</li>
+<li><a href="project-skill.html"><span class="n">7</span><span>Project 與 Skill</span></a>
+</li>
+<li><a href="connectors.html"><span class="n">8</span><span>接上信箱與雲端硬碟</span></a>
+</li>
+<li><a href="team-policy.html"><span class="n">9</span><span>團隊方案與一頁守則</span></a>
+</li>
+</ul>
+<h2>統整</h2><ul class="nav-list">
+<li><a href="concepts.html"><span class="n">A</span><span>觀念地圖</span></a>
+</li>
+<li><a href="toolkit.html"><span class="n">B</span><span>工具箱</span></a>
+</li>
+</ul>
+  </nav>
+  <main id="main">
+<article class="article"><header class="chapter-head">
+<div class="kicker">案例 4</div>
+<h1><span class="ph">整理報名表和問卷之前，</span><span class="ph">先過紅黃綠燈</span></h1>
+<p class="lead">共餐節辦完，186 筆報名表和 93 份問卷等著整理。先分清楚哪些資料能交給 Claude、哪些要先處理、哪些根本不放，再動手清理、統計和歸類。</p>
+<ul class="chips"><li><b>閱讀</b>18 分鐘</li><li><b>用到的功能</b>上傳試算表、建立 Excel 檔案、一般對話</li><li><b>方案</b>免費版就能做</li></ul>
+</header>
+<figure class="hero"><img src="assets/img/ch04.webp" alt="淑芬姐坐在會計桌前推起老花眼鏡，看著螢幕上的表格和長條圖，一臉驚喜" width="1536" height="1024"></figure>
+<section class="learn"><h2>這一章你會學到</h2><ul><li>貼任何資料前先問三個問題，用紅黃綠燈判斷能不能放</li><li>照六個步驟在自己電腦上把報名表去識別化</li><li>讓它先健檢、再清理分析、把開放題歸類，並且自己抽驗結果</li></ul></section>
+<aside class="scene">
+  <p>7 月 10 日的夏日共餐節辦完了。行政與會計淑芬姐手上有兩個檔案：Google 表單匯出的報名表，186 筆；回饋問卷，93 份，裡面有兩題開放題。美玲想在月底前看到各里來了多少報名、年齡分布、多少人願意當志工，還有大家到底說了什麼。</p>
+  <p>淑芬姐聽阿哲說 Claude 會做表格，決定試一次。她打開報名表看了一眼欄位：姓名、電話、住址、出生年、里別、飲食需求、是否願意當志工。接著就要把整個檔案拖進對話框。</p>
+  <p>社工柏翰剛好端著便當經過：「等一下，先過燈號。」</p>
+</aside>
+
+<ol class="flow">
+  <li><b>過燈號</b><span>這份資料能不能放</span></li>
+  <li><b>去識別化</b><span>在自己電腦上做</span></li>
+  <li><b>健檢</b><span>只看問題，不改資料</span></li>
+  <li><b>清理分析</b><span>照同意的規則做</span></li>
+  <li><b>抽驗</b><span>列數、數字、分類</span></li>
+</ol>
+
+<h2 id="s1"><span class="step-no">步驟 1</span>拖進去之前，先問三個問題</h2>
+
+<p>柏翰不背法條，他平常只問自己三件事。</p>
+
+<ul>
+  <li><strong>這是誰的資料？</strong>報名表上 186 筆都是鄰居的資料，協會只是代為保管。他們填表的時候，是為了參加共餐節。</li>
+  <li><strong>流出去會怎樣？</strong>姓名加電話加住址，再加上出生年，詐騙的人拿到就能用。有人還在飲食欄寫了自己的病。</li>
+  <li><strong>錯了會怎樣？</strong>如果里別人數算錯，明年的食材和宣傳就跟著配錯，送給理事會的數字也是錯的。</li>
+</ul>
+
+<p>前兩題決定能不能放，第三題決定你要查得多仔細。把答案分成三種顏色，就是下面這張表。</p>
+
+<div class="lights">
+  <div class="light green"><h4>綠燈：可以直接用</h4><ul>
+    <li>官網文案、已公開的年報</li>
+    <li>公開的法規與補助簡章</li>
+    <li>不含個資的活動企劃、自己寫的草稿</li>
+    <li>空白表單、只有欄位名稱的清單</li>
+  </ul></div>
+  <div class="light yellow"><h4>黃燈：處理過，且用組織指定的帳號</h4><ul>
+    <li>拿掉識別資訊的報名表與服務統計</li>
+    <li>問卷開放題、會議紀錄</li>
+    <li>彙總後的捐款分析</li>
+    <li>未公開的計畫書與預算</li>
+  </ul></div>
+  <div class="light red"><h4>紅燈：不放</h4><ul>
+    <li>認得出是誰的服務對象個案紀錄</li>
+    <li>病歷、身心狀況、諮商內容</li>
+    <li>兒少、受暴者的資料</li>
+    <li>身分與居留狀態、身分證號</li>
+    <li>捐款人姓名加金額或聯絡方式</li>
+    <li>銀行帳號、薪資與考績、密碼</li>
+  </ul></div>
+</div>
+
+<p>原始的報名表有姓名、電話、住址和健康線索，現在這個樣子不能放。處理過之後，它可以變成黃燈。</p>
+
+<p>黃燈的另一個條件是帳號。溪畔試用期間，美玲指定同仁用公務信箱註冊的帳號，不用私人帳號。個人方案（Free、Pro、Max）另外到 <span class="ui">Settings &gt; Privacy</span>（設定中的隱私）看過 <span class="ui">Help improve our AI models</span>（協助改善 AI 模型）這個開關；關掉訓練仍有例外，說明在<a href="start.html">開始之前</a>。</p>
+
+<p>開關只管「會不會拿去訓練」。資料貼上去，就已經離開協會的電腦了，所以燈號還是要照過。</p>
+
+<h3>碰到紅燈，換個問法</h3>
+
+<p>紅燈不代表這件事不能請 Claude 幫忙。不貼名單，改貼欄位名稱請它寫公式；不貼個案紀錄，改貼空白表單請它設計欄位（後面柏翰會示範）。淑芬姐先用第一種：請 Claude 寫 Excel 公式，多加幾個「輔助欄」（用公式先算好等一下需要的資訊）。公式貼在原始檔的副本上，資料不用離開她的電腦。</p>
+
+<figure class="prompt">
+  <figcaption>只給欄位名稱，請它寫公式</figcaption>
+  <pre>我有一份活動報名表在 Excel，裡面有個資，所以不會貼給你。欄位是：
+<mark>［A 姓名、B 電話、C 住址、D 出生年（西元）、E 里別、F 飲食需求、G 是否願意當志工］</mark>
+資料從第 2 列到第 <mark>［187］</mark> 列。
+
+我要在刪掉姓名、電話、住址和出生年之前，先做四個輔助欄：
+1. 編號：R001 起。
+2. 年齡級距：以 <mark>［今年的西元年］</mark> 計算，分 17 歲以下、18–39、40–64、65–79、80 歲以上。空白寫「未填」；不是西元年的寫「待確認」。
+3. 電話格式：10 碼手機號碼寫「一致」，其他寫「不一致」，空白寫「未填」。
+4. 重複組：去掉空格和連字號後，電話相同的列標上同一個組號，沒填電話的不分組。組號裡不能出現電話本身。
+
+請給我每一欄可以直接貼上的公式，一次一欄，並說明貼在哪一格、怎麼往下拉、怎麼檢查有沒有做對。</pre>
+</figure>
+
+<aside class="concept" data-d="diligence">
+  <h4>只給這個任務需要的資料</h4>
+  <p>美玲要的是各里人數、年齡分布和志工比例。沒有一項需要知道誰叫什麼名字、住哪一號。Anthropic 的非營利課程說得很直接：從你實際要達成的目標倒推，決定哪些資料真的必要；看整體模式通常用不到姓名和聯絡方式。</p>
+  <p>這叫資料最小化。做法是先寫下你要回答的問題，再一欄一欄問「回答這些問題要用到它嗎？」用不到的就不放。這也是 4D（委派、描述、辨別、審慎）裡「審慎」的一部分：你要為自己怎麼用 AI 負責。</p>
+</aside>
+
+<h2 id="s2"><span class="step-no">步驟 2</span>在自己電腦上去識別化</h2>
+
+<p>淑芬姐先把原始檔存一份不動，另外複製一份來操作。打開後先看電話欄：開頭的 0 如果不見了，重新匯入，把那一欄設成「文字」（步驟 6 後面會再提）。接著照六步做。</p>
+
+<ol>
+  <li><strong>最小化。</strong>對照美玲的問題，列出要留的欄位。</li>
+  <li><strong>刪直接識別。</strong>姓名、電話、住址、email、LINE ID、身分證號這類欄位不帶走。需要靠電話找重複，就先用上面的輔助欄做完。</li>
+  <li><strong>代號化。</strong>每一列給一個編號。編號和姓名的對照表就是原始檔，留在協會內部，永遠不上傳。</li>
+  <li><strong>模糊化間接識別。</strong>出生年改成年齡級距，確切日期改成月份，少見的狀況改成大類。</li>
+  <li><strong>掃自由文字。</strong>飲食欄、問卷開放題裡常藏著「我先生在某某里當鄰長」這種句子。用 Excel 的尋找功能搜姓氏、路名、學校，再整欄讀過一次。</li>
+  <li><strong>換人檢查。</strong>請另一位同事看：認識這個社區的人，猜得出哪一列是誰嗎？猜得出就再改。改不掉就把那一列的里別或年齡改成「不列出」，或整列不上傳，並記下拿掉幾列，之後列數才對得起來。</li>
+</ol>
+
+<p>做完之後，她開一個全新的空白檔案，只把要留的欄位用「貼上值」搬過去，另存成「共餐節報名_去識別」。用隱藏欄位的方式不行，藏起來的欄位一樣會跟著檔案上傳。</p>
+
+<figure class="illus"><img src="assets/img/ch04-b.webp" alt="淑芬姐的手用黃色便利貼和紙膠帶蓋住表格中的一欄" loading="lazy" width="1536" height="1024"><figcaption>先決定哪些欄位不帶走。實際處理時是刪掉，蓋住或隱藏都不夠。</figcaption></figure>
+
+<div class="table-wrap"><table>
+<thead><tr><th>欄位</th><th>處理前（虛構示例）</th><th>處理後</th></tr></thead>
+<tbody>
+<tr><th>姓名</th><td>王○○</td><td>改成編號 R037</td></tr>
+<tr><th>電話</th><td>0912 開頭的手機</td><td>刪除，只留「電話格式」「重複組」</td></tr>
+<tr><th>住址</th><td>完整門牌</td><td>刪除</td></tr>
+<tr><th>出生年</th><td>1948</td><td>年齡級距 65–79</td></tr>
+<tr><th>里別</th><td>甲里</td><td>保留（人數太少就合併）</td></tr>
+<tr><th>飲食需求</th><td>洗腎，不能喝湯</td><td>有飲食限制</td></tr>
+<tr><th>飲食需求</th><td>素食</td><td>保留「素食」</td></tr>
+<tr><th>願意當志工</th><td>是</td><td>保留</td></tr>
+</tbody>
+</table></div>
+
+<p>「洗腎」「糖尿病」這類字眼是健康資料，一律改成「有飲食限制」。廚房備餐需要的細節，從原始檔看就好。</p>
+
+<aside class="pitfall">
+  <h4>不要請它「幫我去識別化」</h4>
+  <p>把原始檔貼上去，再請它把姓名拿掉，看起來很省事。可是那一步送出的時候，資料已經完整離開你的電腦了。去識別化要在自己電腦上用 Excel 做完，才輪到 Claude。</p>
+</aside>
+
+<aside class="pitfall">
+  <h4>沒有姓名，也可能認得出來</h4>
+  <p>假如某個里只有一位 90 歲以上的參加者，「里別＋年齡」就等於寫了他的名字。人數很少的格子要合併，例如把人少的里併成「其他里」，年齡用寬一點的級距（例如只分到「80 歲以上」，不另分「90 歲以上」）。里別和年齡交叉起來只剩一兩個人的格子也一樣要處理。溪畔自己定的門檻是少於 5 人就合併，這不是法定數字。容易認出人的組別，上傳前就在 Excel 裡合併；給理事會的圖表也照同一個標準。</p>
+</aside>
+
+<h3>法規上要知道的幾點</h3>
+
+<p>個人資料保護法第 2 條所說的個資，包含可以直接或間接識別某個人的資料，所以拿掉姓名不一定就脫離個資。第 6 條把病歷、醫療、基因、性生活、健康檢查、犯罪前科列為原則上不得蒐集、處理或利用的資料，只有法定例外。</p>
+<p>另外，Claude 是境外服務，把個資放上去可能涉及國際傳輸；也要回頭看當初蒐集時告知的內容與目的，是否涵蓋你現在的用法。原始檔還在協會手上、編號能對回本人，所以去識別化後的檔案也請當成個資小心保管。Anthropic 的非營利教學也建議，健康與身心障礙資料不要放（除非組織用的是特定的企業版本），移民身分比照處理。以上只是入門整理，不是法律意見，有疑問請向主管機關或法律專業確認。</p>
+
+<h2 id="s3"><span class="step-no">步驟 3</span>先健檢，一個值都不要改</h2>
+
+<p>開始前確認一個設定：<span class="ui">Settings &gt; Capabilities</span>（設定中的功能）裡的 <span class="ui">Code execution and file creation</span>（執行程式與建立檔案，新版版面叫 <span class="ui">Create and edit files</span>）要打開。個人方案和 Team 通常預設就開著；Team 和 Enterprise 由組織擁有者管理。</p>
+
+<p>淑芬姐上傳去識別化後的檔案，第一則訊息只請它看、不請它改。</p>
+
+<figure class="prompt">
+  <figcaption>資料健檢</figcaption>
+  <pre>附檔是社區活動的報名表，已經拿掉姓名、電話、住址和出生年。欄位：
+<mark>［編號、年齡級距、電話格式、重複組、里別、飲食需求、是否願意當志工］</mark>
+「電話格式」和「重複組」是我用原始電話算出來的輔助欄。
+
+請先不要修改任何資料，回報：
+1. 你實際讀到的總列數
+2. 各欄缺漏幾筆
+3. 同一欄裡寫法不一致的例子（附編號）
+4. 疑似重複的組別，逐組列出判斷依據
+5. 異常或看起來不合理的值
+
+然後提出清理規則，一條一條編號，讓我逐條同意。
+不確定的地方直接說不確定，不要自己決定。</pre>
+</figure>
+
+<figure class="reply">
+  <figcaption><span>Claude 的回應（節錄示意）</span></figcaption>
+  <div>
+    <p>讀到 186 列。目前沒有修改任何值。</p>
+    <ul>
+      <li>電話格式標示「不一致」的有 12 筆。原始號碼不在檔案裡，需要您回原始檔確認。</li>
+      <li>疑似重複 4 組。例如 R014 與 R102：重複組相同，里別、年齡級距相同。另有一組年齡級距不同，比較像是家人共用電話。</li>
+      <li>年齡級距有 1 筆「待確認」（R077）。依您的公式，代表出生年不是西元年，可能寫成民國年。</li>
+      <li>里別有「甲里」「甲」兩種寫法。</li>
+    </ul>
+    <p>建議規則 1：「甲」統一為「甲里」。規則 2：疑似重複只做標記，不刪除，由您確認後再處理。請回覆同意或修改哪一條。</p>
+  </div>
+</figure>
+
+<p>淑芬姐回原始檔一看，R077 的出生年果然填了民國年。那 12 筆電話裡，有幾筆是匯出後開頭的 0 不見了，有幾筆是家裡的市話。這些判斷只有看得到原始資料、也認識鄰居的人做得了。</p>
+
+<h2 id="s4"><span class="step-no">步驟 4</span>照同意的規則清理，再分析</h2>
+
+<figure class="prompt">
+  <figcaption>清理與分析</figcaption>
+  <pre>清理規則我同意 <mark>［第 1、2、3 條］</mark>，第 <mark>［4］</mark> 條改成 <mark>［怎麼改］</mark>。
+另外，經我回原始檔確認：<mark>［R077 的年齡級距是 65–79；R014 與 R102 是同一人，保留 R102］</mark>。
+
+請輸出一個新的 Excel 檔（xlsx），分成幾個工作表：
+1. 清理後資料
+2. 異動紀錄（編號、欄位、原值、新值、依哪一條規則）
+3. 被排除的列與原因
+4. 分析：各里報名人數、年齡級距分布、願意當志工的比例
+
+要求：
+- 分組統計和加總用 Excel 公式，讓我點開儲存格就能檢查。
+- 每個百分比旁邊寫清楚分母是多少、缺漏的有沒有算進去。
+- 人數少於 <mark>［5］</mark> 的組別合併為「其他」。
+- 圖表用繁體中文標籤，做完確認中文有正常顯示。
+- 這是報名資料，不要寫成實際出席人數。</pre>
+</figure>
+
+<p>拿到檔案後，淑芬姐先點開「願意當志工」的比例。分母寫的是「有回答這一題的人」，沒回答的另外列出。這一點很要緊，分母不同，同一個比例可以差很多。她請 Claude 兩種算法都列，給美玲選。</p>
+
+<aside class="concept" data-d="basics">
+  <h4>它什麼時候是「算」，什麼時候是「猜」</h4>
+  <p>開啟建立檔案與執行程式的功能後，Claude 可以寫一小段程式去處理你上傳的試算表。列數、加總、分組是程式實際跑出來的。</p>
+  <p>如果你只貼一張表格截圖，或一大段文字，叫它直接回答「甲里有幾個人」，它就可能像心算一樣看著內容生出一個數字，容易出錯，而且語氣一樣肯定。所以要它處理檔案本身，輸出帶公式的 Excel。程式算得對，規則也可能設錯，公式讓你看得到它怎麼算的。</p>
+</aside>
+
+<aside class="tip">
+  <h4>請它回報讀了幾列</h4>
+  <p>不論是健檢還是歸類，都要它先說實際處理了幾列，跟你的檔案對一下。186 列只讀到 150 列，後面的統計再漂亮也沒有用。</p>
+</aside>
+
+<h2 id="s5"><span class="step-no">步驟 5</span>開放題：先定類別，再逐列標記</h2>
+
+<p>問卷的兩題開放題是「最喜歡什麼」和「希望改進什麼」。淑芬姐一樣先在 Excel 裡刪掉聯絡欄位，把文字讀過一次，遮掉人名和住處，幫每份回覆編號。兩題分開做，一次一題。分類分兩步走，類別由你拍板。</p>
+
+<figure class="prompt">
+  <figcaption>開放題歸類</figcaption>
+  <pre>附檔是活動回饋問卷的開放題，每列有編號，題目是「<mark>［希望改進什麼］</mark>」。
+
+第一步：讀完全部後，先不要分類。提出 5–8 個類別，每個附定義和 2 則原文例子，讓我調整。最後告訴我你讀了幾則。
+
+第二步（等我確認類別後）：逐列標記，一則可以有多個類別。輸出表格：編號｜原文｜類別｜信心（高／低）。
+
+另外單獨列出：
+- 你信心低的
+- 看起來是申訴、涉及安全或有人身體不適的
+
+統計時寫出則數和總回覆數，不要只給百分比。原文一個字都不要改寫。</pre>
+</figure>
+
+<p>Claude 提了「餐點」「排隊與動線」「天氣與座位」「宣傳與報名」等類別。淑芬姐把「天氣與座位」拆成兩類，因為一個要找里辦公處，一個自己就能解決。</p>
+
+<p>單獨列出的那一小份，她當天就拿給美玲看。裡面有一則提到長輩在入口差點滑倒，這種事不能只變成圖表裡的一個數字。</p>
+
+<h2 id="s6"><span class="step-no">步驟 6</span>交出去之前，抽驗</h2>
+
+<ul class="checklist">
+  <li><strong>列數</strong>：清理後的列數加上被排除的列數，等於你上傳的列數（淑芬姐是 186）。</li>
+  <li><strong>三個數字</strong>：挑三個要寫進報告的數字，用 Excel 的篩選、<code>COUNTIF</code>（算出符合條件有幾格的公式）或手算，自己算一次。</li>
+  <li><strong>分類</strong>：抽 30 則看類別貼得對不對，不到 30 則就全部看。</li>
+  <li><strong>異動紀錄</strong>：掃過一次，沒有你沒同意的改動。</li>
+  <li><strong>小格子</strong>：圖表和表格裡沒有只剩一兩個人的組別。</li>
+</ul>
+
+<aside class="concept" data-d="discernment">
+  <h4>先拿你知道答案的資料考它</h4>
+  <p>Anthropic 的非營利課程建議，在把新的分析交給 AI 之前，先用你已經知道正確結果的舊資料測一次。淑芬姐拿以前手算過的一張小表，請它做同樣的統計，看對不對得上。</p>
+  <p>對不上的時候，通常可以找到原因：分母不同、小計列被算進去、同一個里有兩種寫法。把原因寫成規則，下次直接放進提示。測過只代表這類任務比較放心，每次的結果還是要抽查。</p>
+</aside>
+
+<aside class="pitfall">
+  <h4>兩個很容易漏掉的錯</h4>
+  <p><strong>電話開頭的 0 被吃掉。</strong>用 Excel 打開匯出檔時，電話可能被當成數字，0912 變成 912。匯入時把電話欄設成「文字」，之後要打電話聯絡志工才找得到人。</p>
+  <p><strong>疑似重複不要讓它自動合併。</strong>夫妻、祖孫常共用一支電話或一個 email。合併掉一筆，可能就少準備一份餐，也少了一位志工。列出依據，由認識的人決定。</p>
+</aside>
+
+<h2 id="s7">柏翰的訪談紀錄：換一個做法</h2>
+
+<p>看淑芬姐做完，柏翰也想到自己的訪談紀錄。家訪回來常是一大段混在一起的筆記，整理很花時間。可是個案紀錄是紅燈，裡面的情境太具體，刪掉姓名也認得出來。</p>
+
+<p>他的做法是只拿空白表單和完全虛構的訪談稿來練。虛構是指從頭編一個不存在的人，拿真實個案改幾個字不算。</p>
+
+<figure class="prompt">
+  <figcaption>只給空白表單，請它設計欄位</figcaption>
+  <pre>我是社區協會的社工，想改良家訪紀錄表。不會提供任何真實個案資料。
+下面是我們現在的空白表單欄位：
+<mark>［貼上欄位名稱，不含任何填寫內容］</mark>
+
+請幫我：
+1. 重新設計欄位，把「當事人自述」「工作者觀察」「尚未確認」分開。
+2. 每一欄寫一句填寫原則，提醒只記必要的資訊。
+3. 編一段完全虛構的訪談筆記，示範怎麼填進新表單；人名用代號，不要像任何真實地點或事件。
+4. 列出哪些欄位屬於敏感資料，填寫和保存時要特別注意。</pre>
+</figure>
+
+<p>分成三欄的用意，是讓「他說的」「我看到的」「還不知道的」不會混成一句肯定的話。新表單由柏翰自己填。真實個案資料在協會訂出守則、核准工具之前不放進去，守則怎麼訂在<a href="team-policy.html">案例 9</a>。</p>
+
+<h2 id="s8">別的組織怎麼做</h2>
+
+<aside class="realcase">
+  <h4>請 AI 做工具，資料留在自己電腦</h4>
+  <p>International Rescue Committee 在布吉納法索試點，用 Claude 的對話功能做出單一網頁檔的儀表板範本。衛生所人員把自己的 Excel 拖進去就能看指標，離線可用；放的是彙總數字，不含個別病患紀錄。試點使用 Enterprise 版。</p>
+  <p class="src">來源：<a href="https://claude.com/customers/irc">Anthropic 客戶案例：IRC</a>（內容為組織自述）</p>
+</aside>
+
+<aside class="realcase">
+  <h4>申訴分級：先遮蔽，人做決定</h4>
+  <p>Prosper Global（原 Mercy Corps）處理社區回饋時，先遮蔽直接識別資訊和最敏感的內容，再由 Claude 翻譯、加標籤、提出嚴重度分級，工作人員對照原文確認。該組織說「Claude 不做最後決定」。這套做法仍在試行，使用 Enterprise 版。</p>
+  <p class="src">來源：<a href="https://claude.com/customers/prosper-global">Anthropic 客戶案例：Prosper Global</a>（內容為組織自述）</p>
+</aside>
+
+<section class="try">
+  <h3>換你試試</h3>
+  <p>找一份你手上的名單或問卷，先不要上傳任何東西。</p>
+  <ol>
+    <li>寫下主管或你自己想回答的三個問題。</li>
+    <li>列出所有欄位，逐欄標上綠、黃、紅，劃掉回答問題用不到的。</li>
+    <li>在自己電腦上做出去識別化的新檔，請一位同事猜猜看認不認得出誰。</li>
+    <li>過了同事那一關，再用健檢提示上傳，只看它回報什麼。</li>
+  </ol>
+</section>
+
+<section class="takeaways">
+  <h2 id="s9">這一章帶走什麼</h2>
+  <ul>
+    <li>貼之前先問：這是誰的資料、流出去會怎樣、錯了會怎樣。拿不準就當紅燈。</li>
+    <li>只帶回答問題需要的欄位。去識別化在自己電腦上做完，對照表永遠不上傳。</li>
+    <li>沒有姓名也可能認得出人，人數很少的格子要合併。</li>
+    <li>先健檢、再清理；要帶公式的 Excel 和異動紀錄，重複與否由人決定。</li>
+    <li>列數對得起來、抽算三個數字、抽查分類，做完才交出去。</li>
+  </ul>
+</section>
+
+<section class="sources">
+  <h2 id="s10">資料來源</h2>
+  <ol>
+    <li>全國法規資料庫，〈個人資料保護法〉第 2 條，<a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050021&amp;flno=2">law.moj.gov.tw</a>（查詢日 2026-12-23）</li>
+    <li>全國法規資料庫，〈個人資料保護法〉第 6 條，<a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050021&amp;flno=6">law.moj.gov.tw</a>（查詢日 2026-12-23）</li>
+    <li>Claude Academy，〈Understanding privacy and data〉（資料最小化、從目標倒推），<a href="https://academy.claude.com/courses/ai-fluency-for-nonprofits/understanding-privacy-and-data">academy.claude.com</a>（查詢日 2026-12-23）</li>
+    <li>Claude Academy，〈Data analysis with AI〉（先用已知答案的資料測試），<a href="https://academy.claude.com/courses/ai-fluency-for-nonprofits/data-analysis-with-ai">academy.claude.com</a>（查詢日 2026-12-23）</li>
+    <li>Claude Academy，〈Data handling and your AI use policy〉（健康、身心障礙與移民身分資料），<a href="https://academy.claude.com/tutorials/claude-for-nonprofits-data-handling-and-your-ai-use-policy">academy.claude.com/tutorials</a>（查詢日 2026-12-23）</li>
+    <li>Anthropic 說明中心，〈Create and edit files with Claude〉，<a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude">support.claude.com/en/articles/12111783</a>（查詢日 2026-12-23）</li>
+    <li>Anthropic 隱私中心，〈Is my data used for model training?〉，<a href="https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training">privacy.claude.com/en/articles/10023580</a>（查詢日 2026-12-23）</li>
+    <li>Anthropic 隱私中心，〈How do I change my model improvement privacy settings?〉（開關名稱、位置與例外），<a href="https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings">privacy.claude.com/en/articles/12109829</a>（查詢日 2026-12-23）</li>
+    <li>Anthropic，〈International Rescue Committee〉客戶案例，<a href="https://claude.com/customers/irc">claude.com/customers/irc</a>（查詢日 2026-12-23）</li>
+    <li>Anthropic，〈Prosper Global〉客戶案例，<a href="https://claude.com/customers/prosper-global">claude.com/customers/prosper-global</a>（查詢日 2026-12-23）</li>
+  </ol>
+</section>
+<nav class="pager" aria-label="上一章與下一章">
+<a class="prev" href="grant.html"><small>← 上一章</small><b>讀簡章、寫申請書</b></a>
+<a class="next" href="report-thanks.html"><small>下一章 →</small><b>結案報告與感謝信</b></a>
+</nav></article>
+<footer class="foot article">資料查詢日：2026-12-23。Claude 的功能、方案與價格變動很快，操作前請以官方頁面為準。文中的「溪畔協會」與人物是為了教學虛構的，提示範例可以自由複製、改寫。本站是非官方的教學整理，與 Anthropic 沒有隸屬關係；法規內容是入門說明，不是法律意見。插圖由 AI 生成。</footer>
+  </main>
+</div>
+<script src="assets/app.js?v=2026-12-23"></script>
+</body>
+</html>

@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一份事實底稿，變出四個平台的宣傳文｜NGO × Claude 實務入門</title>
+<meta name="description" content="同一場活動，要在 Facebook、Instagram、LINE 和電子報各說一次。先把事實寫成一張底稿，再請 Claude 依底稿改寫，日期和數字就不會各說各話。">
+<meta property="og:title" content="一份事實底稿，變出四個平台的宣傳文｜NGO × Claude 實務入門">
+<meta property="og:description" content="同一場活動，要在 Facebook、Instagram、LINE 和電子報各說一次。先把事實寫成一張底稿，再請 Claude 依底稿改寫，日期和數字就不會各說各話。">
+<meta property="og:url" content="https://junsuwhy.github.io/ngo-claude/posts.html">
+<meta property="og:image" content="https://junsuwhy.github.io/ngo-claude/assets/img/ch02.webp">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=2026-12-23">
+</head>
+<body>
+<a class="skip" href="#main">跳到內文</a>
+<header class="topbar">
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="sidebar">☰ 章節</button>
+  <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="9" fill="#b44a26"/><path d="M9 21.5c0-5.2 3.1-9 7-9s7 3.8 7 9" fill="none" stroke="#faf5ea" stroke-width="2.4" stroke-linecap="round"/><circle cx="16" cy="10" r="2.6" fill="#e2ae3a"/></svg><span>NGO × Claude 實務入門</span><small>從第一個任務開始</small></a>
+  <span class="spacer"></span>
+  <span class="crumb">案例 2　一份底稿，四種貼文</span>
+</header>
+<div class="progress" aria-hidden="true"></div>
+<div class="layout">
+  <nav class="sidebar" id="sidebar" aria-label="章節">
+<h2>開始</h2><ul class="nav-list">
+<li><a href="index.html"><span class="n">·</span><span>首頁</span></a>
+</li>
+<li><a href="start.html"><span class="n">0</span><span>十五分鐘準備好</span></a>
+</li>
+</ul>
+<h2>實務案例</h2><ul class="nav-list">
+<li><a href="meeting-notes.html"><span class="n">1</span><span>把會議變成紀錄與待辦</span></a>
+</li>
+<li><a href="posts.html" aria-current="page"><span class="n">2</span><span>一份底稿，四種貼文</span></a>
+<ul class="nav-sub">
+<li><a href="#s1">步驟 1 先寫一張事實底稿</a></li>
+<li><a href="#s2">步驟 2 讓它學會溪畔的語氣</a></li>
+<li><a href="#s3">步驟 3 一次產出四個版本</a></li>
+<li><a href="#s4">步驟 4 挑首句，一次改一件事</a></li>
+<li><a href="#s5">步驟 5 讀起來像不像我們</a></li>
+<li><a href="#s6">把語氣存起來，下次不用再貼</a></li>
+<li><a href="#s7">發布前的兩條界線</a></li>
+<li><a href="#s8">同一套做法，還能用在哪裡</a></li>
+<li><a href="#s9">這一章帶走什麼</a></li>
+<li><a href="#s10">資料來源</a></li>
+</ul>
+</li>
+<li><a href="grant.html"><span class="n">3</span><span>讀簡章、寫申請書</span></a>
+</li>
+<li><a href="spreadsheet.html"><span class="n">4</span><span>報名表與問卷：先過燈號</span></a>
+</li>
+<li><a href="report-thanks.html"><span class="n">5</span><span>結案報告與感謝信</span></a>
+</li>
+<li><a href="research.html"><span class="n">6</span><span>查資料：每個來源都點開</span></a>
+</li>
+<li><a href="project-skill.html"><span class="n">7</span><span>Project 與 Skill</span></a>
+</li>
+<li><a href="connectors.html"><span class="n">8</span><span>接上信箱與雲端硬碟</span></a>
+</li>
+<li><a href="team-policy.html"><span class="n">9</span><span>團隊方案與一頁守則</span></a>
+</li>
+</ul>
+<h2>統整</h2><ul class="nav-list">
+<li><a href="concepts.html"><span class="n">A</span><span>觀念地圖</span></a>
+</li>
+<li><a href="toolkit.html"><span class="n">B</span><span>工具箱</span></a>
+</li>
+</ul>
+  </nav>
+  <main id="main">
+<article class="article"><header class="chapter-head">
+<div class="kicker">案例 2</div>
+<h1><span class="ph">一份事實底稿，</span><span class="ph">變出四個平台的宣傳文</span></h1>
+<p class="lead">同一場活動，要在 Facebook、Instagram、LINE 和電子報各說一次。先把事實寫成一張底稿，再請 Claude 依底稿改寫，日期和數字就不會各說各話。</p>
+<ul class="chips"><li><b>閱讀</b>12 分鐘</li><li><b>用到的功能</b>一般對話、提供範例、Projects</li><li><b>方案</b>免費版就能做</li></ul>
+</header>
+<figure class="hero"><img src="assets/img/ch02.webp" alt="阿哲拿著手機坐在桌前，桌上一張紙飄出四張形狀不同的訊息卡片" width="1536" height="1024"></figure>
+<section class="learn"><h2>這一章你會學到</h2><ul><li>用一張事實底稿管住四個版本的日期、地點和數字</li><li>給過去的貼文當範例，讓它學到你們的語氣和長度</li><li>發文前要自己查的事：星期、連結、用語、照片同意</li></ul></section>
+<aside class="scene">
+  <p>六月初，夏日共餐節的報名表單剛上線。傳播與募款專員阿哲手上有四件事要做：Facebook 貼文、Instagram 貼文、LINE 官方帳號群發、電子報。活動在 7 月 10 日，預計 200 人參加，還要找到 20 位志工。</p>
+  <p>以前他的做法是先寫好 Facebook，再複製到其他地方刪刪改改。改到第三版常常出事：LINE 上的集合時間是舊的，電子報漏了「雨天照常」，有人打電話來問到底要不要帶餐具。</p>
+  <p>這次他打算換個順序：先把事實寫清楚，再讓 Claude 改寫。</p>
+</aside>
+
+<ol class="flow">
+  <li><b>底稿</b><span>事實只寫一次</span></li>
+  <li><b>語氣</b><span>拿舊貼文當範例</span></li>
+  <li><b>四版</b><span>一次產出，附比對表</span></li>
+  <li><b>挑改</b><span>首句多要幾個</span></li>
+  <li><b>查核</b><span>人看過才發布</span></li>
+</ol>
+
+<h2 id="s1"><span class="step-no">步驟 1</span>先寫一張事實底稿</h2>
+
+<p>打開 Claude 之前，阿哲先花十分鐘填一張底稿。一定要有的是六項：發生什麼事、時間地點、對象、想讓讀者做的一件事、連結，還有不能公開的事。費用、志工工作、截止日這些，依活動再加。</p>
+
+<figure class="prompt">
+  <figcaption>事實底稿（阿哲填好的樣子）</figcaption>
+  <pre>事件：<mark>［溪畔社區共好協會「夏日共餐節」］</mark>
+時間地點：<mark>［7 月 10 日（六）11:00 到 14:00，里民活動中心，雨天照常］</mark>
+對象：<mark>［社區居民、長輩、親子，預計 200 人；另招募志工 20 位］</mark>
+費用：<mark>［免費，需先報名］</mark>
+志工做什麼：<mark>［場地布置、備餐、接待、收拾］</mark>
+想讓讀者做的一件事：<mark>［填報名表，在表上勾「參加」或「當志工」］</mark>
+期限：<mark>［6 月 30 日截止］</mark>
+連結：<mark>［https://example.org/summer-meal］</mark>
+不能公開的事：<mark>［長輩的姓名和住址、個別家庭狀況、還沒談定的贊助單位］</mark></pre>
+</figure>
+
+<p>這張紙有兩個用途。第一，四個版本的事實只能從這裡來。之後你在提示裡會明說這一點，沒寫在底稿上的時間、贊助單位、好康，它就沒有理由寫出來。第二，有變動時只改一個地方。場地換了，改底稿，再請它重做。</p>
+
+<p>「不能公開的事」這一欄請認真填。你在辦公室聽到的事，很容易順手寫進背景裡。個資本身不要貼進來，寫類別就夠了。</p>
+
+<aside class="tip">
+  <h4>底稿也可以請它幫你檢查</h4>
+  <p>把底稿貼上去，加一句：「如果你是第一次聽到這個活動的居民，看完還會想問什麼？列五題。」會不會供餐、能不能臨時到場、有沒有停車位，這些問題在發文前回答，比發文後接電話省事。答得出來的補進底稿，答不出來的去問負責的人。</p>
+</aside>
+
+<h2 id="s2"><span class="step-no">步驟 2</span>讓它學會溪畔的語氣</h2>
+
+<p>每個組織說話都有自己的習慣。溪畔稱服務對象「長輩」或「阿公阿嬤」，不寫「獨居老人」，也不寫「弱勢」。句子短，常從一個現場的小畫面開始。這些事 Claude 不知道，你得告訴它。</p>
+
+<div class="compare">
+  <div class="bad">
+    <h4>只給形容詞</h4>
+    <pre>幫我寫共餐節的貼文，
+寫溫暖一點。</pre>
+    <p>「溫暖」有一百種寫法。它多半交出一篇很客氣、放到哪個單位都能用的文章。</p>
+  </div>
+  <div class="good">
+    <h4>給範例和稱呼規則</h4>
+    <pre>下面是我們過去回應不錯的三篇貼文。
+請學語氣、句子長度和分段方式。
+不要沿用裡面的故事、人物和數字。
+稱呼用「長輩」「阿公阿嬤」，
+不用「獨居老人」「弱勢」。</pre>
+    <p>它看得到你們實際怎麼說話，也知道範例裡哪些東西不能搬。</p>
+  </div>
+</div>
+
+<p>阿哲從去年的貼文裡挑了三篇：一篇活動預告、一篇招募志工、一篇活動後的感謝。三篇長短和寫法都不太一樣，這樣它學到的是共同的口氣，不會只照著某一篇的結構填空。貼之前，他把裡面的人名和可以認出個人的細節刪掉。</p>
+
+<aside class="concept" data-d="description">
+  <h4>範例比形容詞有用</h4>
+  <p>Anthropic 的官方指引把給範例列為控制語氣、格式和結構最可靠的方式之一。原因很直接：「親切」「活潑」每個人想的不一樣，三篇真的貼文擺在眼前，長度、用詞、有沒有驚嘆號，一看就知道。</p>
+  <p>它也會很注意範例裡的細節。舊貼文寫「現場有綠豆湯」，新貼文就可能冒出綠豆湯。所以要講清楚：學語氣和長度，故事和數字不要沿用。不想被學走的部分，乾脆先從範例裡刪掉。</p>
+</aside>
+
+<h2 id="s3"><span class="step-no">步驟 3</span>一次產出四個版本</h2>
+
+<p>底稿和範例都備好了，阿哲在同一個對話裡送出主提示。</p>
+
+<figure class="prompt">
+  <figcaption>你可以這樣說</figcaption>
+  <pre>依下面的事實底稿，寫四個版本的活動宣傳。事實只能來自底稿，底稿沒有的不要補，需要但缺少的寫［待補］。用台灣用語。範例只學語氣和長度，裡面的故事、人物和數字不要沿用。稱呼用<mark>［「長輩」「阿公阿嬤」］</mark>，不用<mark>［「獨居老人」「弱勢」］</mark>。底稿裡「不能公開的事」任何版本都不能寫。
+
+&lt;底稿&gt;
+<mark>［貼上事實底稿］</mark>
+&lt;/底稿&gt;
+&lt;範例&gt;
+<mark>［貼上 2 到 3 篇過去的貼文］</mark>
+&lt;/範例&gt;
+
+1. Facebook：250 到 400 字，第一句單獨成段。
+2. Instagram：圖說 150 字內、5 個 hashtag（主題標籤），建議圖片內容並寫替代文字。
+3. LINE 官方帳號：100 字內，一個行動、一個連結。
+4. 電子報：3 個主旨、預覽文字（收件匣裡主旨旁的那行字）、300 字內文。
+
+最後用表格比對四版的日期、地點、數字、連結是否一致。</pre>
+</figure>
+
+<p>四個版本的要求不同，是因為讀者看到它們的情境不同。Facebook 要靠第一句讓人停下來；Instagram 先看圖，再看字；LINE 是跳在手機上的訊息；電子報得先讓人願意點開。把字數和結構寫明，它就不會拿同一篇文章剪成四段。</p>
+
+<p>LINE 版要特別短，只放一個行動。官方帳號群發的則數是按收到的人數計算，每一次發送都值得想清楚。</p>
+
+<p>替代文字是給看不到圖片的人聽的說明，螢幕報讀軟體會念出來。寫圖裡有什麼就好，例如「活動中心裡，幾位長輩和小朋友圍著長桌吃飯」。</p>
+
+<figure class="reply">
+  <figcaption><span>Claude 的回應（節錄示意）</span></figcaption>
+  <div>
+    <p><strong>Facebook（開頭）</strong></p>
+    <p>今年夏天，想約你一起吃頓飯。</p>
+    <p>7 月 10 日（六）中午，溪畔在里民活動中心辦「夏日共餐節」。阿公阿嬤、爸爸媽媽、小朋友都歡迎，下雨照常。我們也在找 20 位志工，一起布置、備餐、接待和收拾……</p>
+    <p><strong>一致性比對</strong></p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>版本</th><th>日期</th><th>地點</th><th>數字</th><th>連結</th></tr></thead>
+      <tbody>
+        <tr><th>Facebook</th><td>7/10（六）</td><td>里民活動中心</td><td>志工 20 位，6/30 截止</td><td>相同</td></tr>
+        <tr><th>Instagram</th><td>7/10（六）</td><td>里民活動中心</td><td>志工 20 位，6/30 截止</td><td>圖說寫「見個人檔案連結」</td></tr>
+        <tr><th>LINE</th><td>7/10（六）</td><td>活動中心</td><td>6/30 截止，未提志工人數</td><td>相同</td></tr>
+        <tr><th>電子報</th><td>7/10（六）</td><td>里民活動中心</td><td>志工 20 位，6/30 截止</td><td>相同</td></tr>
+      </tbody>
+    </table></div>
+    <p>提醒：LINE 版地點寫成簡稱，需要改回全名嗎？Instagram 版請記得更新個人檔案上的連結。</p>
+  </div>
+</figure>
+
+<p>比對表幫你很快看出哪裡不一樣，例如這裡的地點簡稱。不過表是同一個模型做的，它可能漏看自己的錯。把它當成索引，最後仍要對著底稿看四篇原文。</p>
+
+<h2 id="s4"><span class="step-no">步驟 4</span>挑首句，一次改一件事</h2>
+
+<p>阿哲覺得 Facebook 的第一句太平。他不要求整篇重寫，只針對這一句多要幾個選擇。</p>
+
+<figure class="prompt">
+  <figcaption>你可以這樣說</figcaption>
+  <pre>Facebook 版的第一句，請給我三個不同方向的寫法：
+一個從現場的畫面開始，一個直接說要找什麼人幫忙，一個用問句。
+每句 <mark>［25］</mark> 字以內，只能用底稿裡的事實，後面的內文不要動。
+每句附一行說明，它比較適合吸引哪一種讀者。</pre>
+</figure>
+
+<figure class="reply">
+  <figcaption><span>Claude 的回應（節錄示意）</span></figcaption>
+  <div>
+    <ol>
+      <li>「長桌擺好，就等你來坐。」適合想帶家人來吃飯的居民。</li>
+      <li>「7 月 10 日，我們需要 20 雙手。」適合想幫忙的人。</li>
+      <li>「這個夏天，想不想和鄰居吃頓飯？」適合還不認識溪畔的人。</li>
+    </ol>
+  </div>
+</figure>
+
+<p>這波最缺的是志工，阿哲選了第二句。選哪一句要看你這次最想讓誰行動，這個判斷在你身上。</p>
+
+<aside class="concept" data-d="basics">
+  <h4>同一題，為什麼每次答案不一樣</h4>
+  <p>Claude 寫字時是一小段一小段往下接。每一步通常有好幾個說得通的選項，它從中挑一個。前面挑得不同，後面就跟著走向不同的句子。所以同一則提示送兩次，拿到的文字多半不會一樣。</p>
+  <p>好處是你可以放心多要幾個版本，不滿意就再要。代價是需要前後一致的時候，不能指望它自己記得上次怎麼寫。把範例、稱呼和格式固定寫下來，每次都給它，結果才會穩。</p>
+</aside>
+
+<p>改內文時也一樣，一次講一件事：「第二段太像公文，改成像在跟鄰居說話，其他不要動。」如果改了事實，例如集合時間，先改底稿，再請它把四版一起更新並重做比對表。只改眼前那一版，就會回到以前四處對不上的狀況。</p>
+
+<h2 id="s5"><span class="step-no">步驟 5</span>讀起來像不像我們</h2>
+
+<p>發布前，阿哲把四篇念出聲音。念到卡住、或覺得「我們不會這樣講」的地方，就是要改的地方。他抓到兩處：一句「誠摯邀請您蒞臨」，改成「歡迎你來」；一句說長輩「終於不再孤單」，整句刪掉，因為長輩看到了不會舒服，協會也沒有依據這樣說。</p>
+
+<aside class="concept" data-d="discernment">
+  <h4>看成品，也看它怎麼配合你</h4>
+  <p>辨別（Discernment）是用自己的判斷檢查 AI 做的事。看成品本身叫產品辨別（非營利版課程譯作產出辨別）：事實對不對、合不合讀者、像不像你們。只有熟悉社區的人，看得出哪句話會讓長輩不舒服。</p>
+  <p>同樣要留意的是表現辨別，看它在這段對話裡的表現：有沒有照你的規則做、是不是又把範例裡的內容搬過來、你一質疑它就全部順著你。發現它的配合方式有問題，直接講，或開新對話把條件重新交代一次。</p>
+</aside>
+
+<p>念完之後，再花三分鐘照清單查一次。</p>
+
+<ul class="checklist">
+  <li><strong>日期和星期</strong>：打開月曆，確認每個日期配的星期幾是對的，活動日和截止日都要看。</li>
+  <li><strong>連結</strong>：每一版都實際點一次，用手機點。表單能填、能送出。</li>
+  <li><strong>用語</strong>：沒有混進「視頻」「質量」「信息」這類中國用語。</li>
+  <li><strong>待補</strong>：文中沒有殘留［待補］或黃色欄位。</li>
+  <li><strong>照片</strong>：是自己拍的或有授權，看得出臉的人同意公開；兒童要有家長或監護人同意。</li>
+</ul>
+
+<p>確認好了，由阿哲自己貼到各平台、自己按發布。</p>
+
+<h2 id="s6">把語氣存起來，下次不用再貼</h2>
+
+<p>這次花的力氣有一大半在整理範例和稱呼規則。把它存起來，下一場活動只要換底稿。</p>
+
+<figure class="prompt">
+  <figcaption>你可以這樣說</figcaption>
+  <pre>根據這次的範例和我改過的地方，幫我整理一頁「語氣規則」，給之後寫對外文字時用。
+內容包括：稱呼服務對象的方式、避免使用的詞、句子和分段習慣、各平台的長度、結尾怎麼邀請讀者。
+只寫能從範例和我的修改看出來的規則，看不出來的列成問題問我。
+不要放任何人名、個案或捐款人的細節。</pre>
+</figure>
+
+<p>看過、改過之後，可以開一個（免費版也能用） <span class="ui">Projects</span>（專案），把這一頁貼進 <span class="ui">Set project instructions</span>（設定專案指示），以後在專案裡寫宣傳文。介面正在改版，你的畫面可能不同。怎麼和同事共用、什麼時候做成 Skill，留到<a href="project-skill.html">案例 7</a>。</p>
+
+<p>如果你們已經通過非營利資格、使用 Team 方案，通常會自動裝好一個非營利外掛（plugin，一組現成的工作流程）。裡面有一個 <span class="ui">org-voice-guide</span>（組織語氣指南）技能，看不到的話請管理者幫忙加入。流程大致是：它先找有沒有現成的指南，沒有就用你們的舊文件來整理（官方示範用了三封舊信），再問你缺的部分。接著它寫一小段樣稿，你確認聽起來像你們，它才儲存。指南裡不要放任何個案或捐款人的細節。要跨對話沿用，得先開啟記憶功能；記憶是個人的，要給全組織用，請另外放一份到共用資料夾。</p>
+
+<h2 id="s7">發布前的兩條界線</h2>
+
+<aside class="pitfall">
+  <h4>貼文裡有募款，文號由人填</h4>
+  <p>共餐節這幾篇只邀請報名和當志工。如果要順便募款，情況就不同了。依《公益勸募條例》第 7 條，勸募團體發起勸募活動前，原則上要向主管機關申請許可。第 15 條另規定，以媒體方式宣傳者，得僅載明或敘明勸募許可文號。文號請承辦人提供，原樣照抄，不要讓 AI 生成或「補上」。發文前確認還在核准的期間和用途內。細節在<a href="report-thanks.html">案例 5</a>。社群貼文怎麼適用，請向主管機關或法律專業確認。</p>
+</aside>
+
+<aside class="pitfall">
+  <h4>不要生成假的服務現場和受助者故事</h4>
+  <p>手上沒有好照片時，可能會想做一張「看起來像」的。Claude 本身不像生圖工具那樣產生照片；其他工具做得到，但大眾未必接受。YouGov 在 2026 年 8 月的美國調查裡，55% 認為虛構的受助者故事或圖像不可接受，21% 認為可接受。這只代表美國成人，仍值得參考。</p>
+  <p>比較穩妥的做法是用插畫，並清楚標示「AI 生成」。故事只寫真的發生過、當事人同意公開的。</p>
+</aside>
+
+<aside class="realcase">
+  <h4>非營利組織的 AI，最常用在溝通行銷</h4>
+  <p>NTEN 與 Bridgespan 在 2026 年調查了 917 位非營利工作者與主管，以美國為主。問主管「組織裡哪些工作已經實際在用 AI」，最多人選的是溝通行銷（70%）。同一份調查中，只有 38.6% 的主管表示組織已有安全、負責使用 AI 的書面指引。</p>
+  <p>用的人多，寫下規矩的組織還不多。語氣和事實查核的做法，值得先建立。全組織的守則見<a href="team-policy.html">案例 9</a>。</p>
+  <p class="src">來源：<a href="https://content.nten.org/wp-content/uploads/2026/09/2026-State-of-Nonprofit-AI.pdf">NTEN、Bridgespan《The State of Nonprofit AI》</a>（數字為問卷受訪者自述）</p>
+</aside>
+
+<h2 id="s8">同一套做法，還能用在哪裡</h2>
+
+<div class="cards">
+  <div class="card"><span class="tag">課程活動</span><h4>招生通知</h4><p>一張底稿，分出給家長的 LINE 訊息、貼在布告欄的公告和給老師的信。</p></div>
+  <div class="card"><span class="tag">臨時狀況</span><h4>異動公告</h4><p>停辦或改期時先更新底稿，再產出各平台版本。發不發、怎麼說，由主管決定。</p></div>
+  <div class="card"><span class="tag">活動之後</span><h4>感謝貼文</h4><p>底稿換成實際到場人數和可公開的花絮。數字等統計完再寫。</p></div>
+</div>
+
+<section class="try">
+  <h3>換你試試</h3>
+  <p>挑一個下個月的活動，用二十分鐘做一次：</p>
+  <ol>
+    <li>照那六項寫事實底稿，特別想一想「不能公開的事」。</li>
+    <li>找兩三篇回應不錯的舊貼文，刪掉人名。</li>
+    <li>送出主提示，對著底稿檢查四個版本。</li>
+    <li>念出聲音，把「我們不會這樣講」的句子記下來，加進語氣規則。</li>
+  </ol>
+</section>
+
+<section class="takeaways">
+  <h2 id="s9">這一章帶走什麼</h2>
+  <ul>
+    <li>事實只寫在一張底稿上。有變動先改底稿，再更新各版本。</li>
+    <li>給兩三篇範例，並說明只學語氣和長度，故事和數字不要沿用。</li>
+    <li>它每次寫的都可能不同。想要選擇就多要幾版，想要一致就固定指示和範例。</li>
+    <li>星期、連結、用語、照片同意，發布前由人查過。</li>
+    <li>勸募許可文號由人提供；不用生成的假照片和假故事代替真實現場。</li>
+  </ul>
+</section>
+
+<section class="sources">
+  <h2 id="s10">資料來源</h2>
+  <ol>
+    <li>Anthropic，〈Prompting best practices〉，<a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices">platform.claude.com/docs</a>（查詢日 2026-12-23）</li>
+    <li>Claude Academy，〈Find funders and report on grants with Claude for Nonprofits〉（語氣指南做法），<a href="https://academy.claude.com/tutorials/fundraising-with-claude-for-nonprofits">academy.claude.com/tutorials/fundraising-with-claude-for-nonprofits</a>（查詢日 2026-12-23）</li>
+    <li>Claude Academy，〈非營利組織的 AI 流暢度〉4D 框架一課（辨別的定義），<a href="https://academy.claude.com/zh-TW/courses/ai-fluency-for-nonprofits/the-4d-framework">academy.claude.com/zh-TW</a>（查詢日 2026-12-23）</li>
+    <li>Anthropic 說明中心，〈How can I create and manage projects?〉（專案指示），<a href="https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects">support.claude.com/en/articles/9519177</a>（查詢日 2026-12-23）</li>
+    <li>Anthropic 說明中心，〈Can Claude produce images?〉，<a href="https://support.claude.com/en/articles/9002504-can-claude-produce-images">support.claude.com/en/articles/9002504</a>（查詢日 2026-12-23）</li>
+    <li>LINE Developers，〈How to count messages〉，<a href="https://developers.line.biz/en/tips/2026/05/28/how-to-count-messages/">developers.line.biz</a>（查詢日 2026-12-23）</li>
+    <li>全國法規資料庫，〈公益勸募條例〉，<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050138">law.moj.gov.tw</a>（查詢日 2026-12-23）</li>
+    <li>NTEN、Bridgespan，〈The State of Nonprofit AI〉，<a href="https://content.nten.org/wp-content/uploads/2026/09/2026-State-of-Nonprofit-AI.pdf">content.nten.org</a>（查詢日 2026-12-23）</li>
+    <li>YouGov，〈AI use in the charity sector〉（美國調查），<a href="https://yougov.com/en-us/articles/55996-ai-use-in-the-charity-sector-where-people-in-the-us-draw-the-line">yougov.com</a>（查詢日 2026-12-23）</li>
+  </ol>
+</section>
+<nav class="pager" aria-label="上一章與下一章">
+<a class="prev" href="meeting-notes.html"><small>← 上一章</small><b>把會議變成紀錄與待辦</b></a>
+<a class="next" href="grant.html"><small>下一章 →</small><b>讀簡章、寫申請書</b></a>
+</nav></article>
+<footer class="foot article">資料查詢日：2026-12-23。Claude 的功能、方案與價格變動很快，操作前請以官方頁面為準。文中的「溪畔協會」與人物是為了教學虛構的，提示範例可以自由複製、改寫。本站是非官方的教學整理，與 Anthropic 沒有隸屬關係；法規內容是入門說明，不是法律意見。插圖由 AI 生成。</footer>
+  </main>
+</div>
+<script src="assets/app.js?v=2026-12-23"></script>
+</body>
+</html>

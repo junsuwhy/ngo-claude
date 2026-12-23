@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>結案報告不美化，感謝信不代筆人情｜NGO × Claude 實務入門</title>
+<meta name="description" content="補助案要結案，捐款人要感謝。這一章讓 Claude 幫忙對數字、起草信件，把差異原因、當事人的同意和最後的署名留在人手上。">
+<meta property="og:title" content="結案報告不美化，感謝信不代筆人情｜NGO × Claude 實務入門">
+<meta property="og:description" content="補助案要結案，捐款人要感謝。這一章讓 Claude 幫忙對數字、起草信件，把差異原因、當事人的同意和最後的署名留在人手上。">
+<meta property="og:url" content="https://junsuwhy.github.io/ngo-claude/report-thanks.html">
+<meta property="og:image" content="https://junsuwhy.github.io/ngo-claude/assets/img/ch05.webp">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=2026-12-23">
+</head>
+<body>
+<a class="skip" href="#main">跳到內文</a>
+<header class="topbar">
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="sidebar">☰ 章節</button>
+  <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="9" fill="#b44a26"/><path d="M9 21.5c0-5.2 3.1-9 7-9s7 3.8 7 9" fill="none" stroke="#faf5ea" stroke-width="2.4" stroke-linecap="round"/><circle cx="16" cy="10" r="2.6" fill="#e2ae3a"/></svg><span>NGO × Claude 實務入門</span><small>從第一個任務開始</small></a>
+  <span class="spacer"></span>
+  <span class="crumb">案例 5　結案報告與感謝信</span>
+</header>
+<div class="progress" aria-hidden="true"></div>
+<div class="layout">
+  <nav class="sidebar" id="sidebar" aria-label="章節">
+<h2>開始</h2><ul class="nav-list">
+<li><a href="index.html"><span class="n">·</span><span>首頁</span></a>
+</li>
+<li><a href="start.html"><span class="n">0</span><span>十五分鐘準備好</span></a>
+</li>
+</ul>
+<h2>實務案例</h2><ul class="nav-list">
+<li><a href="meeting-notes.html"><span class="n">1</span><span>把會議變成紀錄與待辦</span></a>
+</li>
+<li><a href="posts.html"><span class="n">2</span><span>一份底稿，四種貼文</span></a>
+</li>
+<li><a href="grant.html"><span class="n">3</span><span>讀簡章、寫申請書</span></a>
+</li>
+<li><a href="spreadsheet.html"><span class="n">4</span><span>報名表與問卷：先過燈號</span></a>
+</li>
+<li><a href="report-thanks.html" aria-current="page"><span class="n">5</span><span>結案報告與感謝信</span></a>
+<ul class="nav-sub">
+<li><a href="#s1">步驟 1 結案報告先備好四樣東西</a></li>
+<li><a href="#s2">步驟 2 先出一張對照表，不寫全文</a></li>
+<li><a href="#s3">步驟 3 寫全文，再照清單驗收</a></li>
+<li><a href="#s4">步驟 4 感謝信：名單留在自己電腦</a></li>
+<li><a href="#s5">步驟 5 定期捐款人更新：也要寫不順的事</a></li>
+<li><a href="#s6">步驟 6 故事裡的人，要寫得像個人</a></li>
+<li><a href="#s7">用了 AI，要不要說</a></li>
+<li><a href="#s8">信裡如果在募款，先看法規</a></li>
+<li><a href="#s9">同一套做法，還能用在哪裡</a></li>
+<li><a href="#s10">這一章帶走什麼</a></li>
+<li><a href="#s11">資料來源</a></li>
+</ul>
+</li>
+<li><a href="research.html"><span class="n">6</span><span>查資料：每個來源都點開</span></a>
+</li>
+<li><a href="project-skill.html"><span class="n">7</span><span>Project 與 Skill</span></a>
+</li>
+<li><a href="connectors.html"><span class="n">8</span><span>接上信箱與雲端硬碟</span></a>
+</li>
+<li><a href="team-policy.html"><span class="n">9</span><span>團隊方案與一頁守則</span></a>
+</li>
+</ul>
+<h2>統整</h2><ul class="nav-list">
+<li><a href="concepts.html"><span class="n">A</span><span>觀念地圖</span></a>
+</li>
+<li><a href="toolkit.html"><span class="n">B</span><span>工具箱</span></a>
+</li>
+</ul>
+  </nav>
+  <main id="main">
+<article class="article"><header class="chapter-head">
+<div class="kicker">案例 5</div>
+<h1><span class="ph">結案報告不美化，</span><span class="ph">感謝信不代筆人情</span></h1>
+<p class="lead">補助案要結案，捐款人要感謝。這一章讓 Claude 幫忙對數字、起草信件，把差異原因、當事人的同意和最後的署名留在人手上。</p>
+<ul class="chips"><li><b>閱讀</b>13 分鐘</li><li><b>用到的功能</b>一般對話、上傳檔案、合併列印</li><li><b>方案</b>免費版可以做；非營利團隊方案有專用技能</li></ul>
+</header>
+<figure class="hero"><img src="assets/img/ch05.webp" alt="阿哲和怡君並肩坐在大桌前，桌上散著活動照片、信封、感謝卡和一張長條圖，阿哲正在手寫卡片" width="1536" height="1024"></figure>
+<section class="learn"><h2>這一章你會學到</h2><ul><li>先做一張「原訂與實際」對照表，再寫結案報告，差異原因由你提供</li><li>不貼捐款人名單，也能寫出感謝信和定期捐款人的季更新</li><li>故事怎麼寫才保住當事人的尊嚴，用了 AI 什麼時候要說</li></ul></section>
+<aside class="scene">
+  <p>秋天，溪畔協會有一件支持「長輩共餐」的補助案要結案。那是去年核定的案子，執行期到今年九月，和<a href="grant.html">案例 3</a> 六月才開始徵件的新計畫是兩回事。怡君打開核定的計畫書，上面寫著全年 2,400 人次。她手上的出席紀錄加起來是 2,150 人次。</p>
+  <p>同一週，傳播與募款專員阿哲在另一張桌子上發愁。年底快到了，捐款人的感謝信和定期捐款人的更新都還沒動筆。</p>
+  <p>這兩件事要交代的對象不同，要守的規矩很像：數字是真的，故事裡的人被好好對待，寄出去的每個字有人負責。</p>
+</aside>
+
+<ol class="flow">
+  <li><b>備料</b><span>格式、核定內容、成果、支出</span></li>
+  <li><b>對照</b><span>先出表，人解釋差異</span></li>
+  <li><b>寫信</b><span>用預留欄位，回自己電腦合併</span></li>
+  <li><b>看人</b><span>尊嚴、同意、有沒有虛構</span></li>
+  <li><b>負責</b><span>決定是否揭露，核對後送出</span></li>
+</ol>
+
+<h2 id="s1"><span class="step-no">步驟 1</span>結案報告先備好四樣東西</h2>
+
+<p>怡君沒有一開口就說「幫我寫結案報告」。她先花半小時把材料湊齊。這和 Anthropic 官方募款教學建議準備的東西大致相同：</p>
+
+<ul>
+  <li><strong>補助單位的報告格式。</strong>欄位、字數、要附什麼。</li>
+  <li><strong>核定的計畫與指標。</strong>以核定版為準。申請時的草稿常常改過，別拿錯。</li>
+  <li><strong>期間的成果數據。</strong>場次、人次、問卷結果。姓名、電話、健康狀況這些欄位先拿掉。</li>
+  <li><strong>依預算科目的支出。</strong>科目、核定金額、實支金額。向淑芬姐要，和會計帳同一個版本。</li>
+</ul>
+
+<p>如果你們是經過驗證的非營利 Team 或 Enterprise 方案，通常會看到一組非營利技能（技能是預先寫好的工作步驟，讓 Claude 照著做），其中的 <span class="ui">grant-reporting</span>（補助成果報告）就是做這件事的；看不到可以請管理員加入。免費版沒關係，用下面的提示一樣做得到。</p>
+
+<h2 id="s2"><span class="step-no">步驟 2</span>先出一張對照表，不寫全文</h2>
+
+<p>全文一寫出來，通順的句子會讓人忘記回頭看數字。怡君要它先只交一張表。提示裡 <code>&lt;支出&gt;…&lt;/支出&gt;</code> 這類記號只是用來分隔不同的資料，做法和<a href="meeting-notes.html">案例 1</a> 一樣。</p>
+
+<figure class="prompt">
+  <figcaption>你可以這樣說</figcaption>
+  <pre>請協助我寫補助案的結案報告。材料如下，都已去掉個人資料。
+
+&lt;補助單位格式&gt;<mark>［貼上或上傳報告格式］</mark>&lt;/補助單位格式&gt;
+&lt;核定計畫與指標&gt;<mark>［貼上核定版］</mark>&lt;/核定計畫與指標&gt;
+&lt;成果紀錄&gt;<mark>［日期、場次、人次、人數、問卷結果］</mark>&lt;/成果紀錄&gt;
+&lt;支出&gt;<mark>［科目｜核定金額｜實支金額］</mark>&lt;/支出&gt;
+
+先只輸出一張表：指標｜原訂｜實際｜差異｜資料來源｜需要我解釋的問題。
+規則：
+- 人次和人數分開列。
+- 來源互相衝突時，兩個數字都列出來，不要自己選。
+- 沒有資料的格子寫【待補】，不要推估。
+- 差異原因先不要寫，列成問題問我。
+等我回覆後，再依格式寫全文。未達成的項目如實寫，不要淡化。</pre>
+</figure>
+
+<figure class="reply">
+  <figcaption><span>Claude 的回應（節錄示意）</span></figcaption>
+  <div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>指標</th><th>原訂</th><th>實際</th><th>差異</th><th>資料來源</th><th>需要你解釋的問題</th></tr></thead>
+      <tbody>
+        <tr><th>長輩共餐人次</th><td>2,400</td><td>2,150</td><td>少 250（達成約 89.6%）</td><td>出席紀錄</td><td>差異的原因是什麼？</td></tr>
+        <tr><th>長輩共餐人數</th><td>【待補】</td><td>名冊 68／簽到表 71</td><td>無法計算</td><td>兩份紀錄不一致</td><td>哪一份為準？差的 3 位是誰登記的？</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</figure>
+
+<p>怡君回答：七月颱風停辦兩週，是原因之一。Claude 接著提醒，共餐一週兩次，停兩週是四場，請她用實際出席紀錄估一下，這四場能解釋 250 人次裡的多少。</p>
+
+<p>她翻了紀錄，發現停辦大約只能解釋一百人次上下。剩下的部分她還不知道。她去問帶班的同事，查到什麼寫什麼；查不清楚的，就寫「其餘原因仍在了解」。人數那一格，她回頭對簽到表，確認後才填。</p>
+
+<aside class="pitfall">
+  <h4>它很會把沒達標寫得好看</h4>
+  <p>讓它自由發揮，你可能看到「雖受天候影響，服務仍展現高度韌性，成效顯著」。這句話沒有一個字可以查證。規則很簡單：差異原因由你提供，每個形容詞都要有資料撐。沒有在活動前後各測一次，就不寫「顯著提升」。</p>
+  <p>非營利外掛（plugin，打包好的一組技能）裡的 <span class="ui">grant-reporting</span> 技能，指示中寫明：成果報告的數字，使用者要求兩次也不改；只有部分期間的資料，不推算全年；服務對象只呈現總數，人數少到可能被認出來時，併成較大的類別。這是依 2026 年 12 月的 1.0.1 版，安裝後才看得到，之後可能更新。它是給 Claude 的指示，不保證每次都做到；用一般對話時更要自己守。</p>
+  <p>另外，指標沒達標或經費超支，送件前先跟承辦窗口談。官方募款教學也是這樣建議。窗口事先知道，比收到報告才發現好處理得多。</p>
+</aside>
+
+<h2 id="s3"><span class="step-no">步驟 3</span>寫全文，再照清單驗收</h2>
+
+<p>表上的問題都回答完，怡君才說「請依格式寫全文，只用表裡和我補充的內容」。初稿出來後，她照下面四項對。</p>
+
+<ul class="checklist">
+  <li>人次和人數沒有混用，每個百分比都看得出分母是什麼</li>
+  <li>經費數字和會計帳一致，請淑芬姐看過</li>
+  <li>引用的回饋和照片都有當事人同意，引言沒有被「潤」成不是原話</li>
+  <li>沒有殘留的【待補】，格式上的每一欄都填了</li>
+</ul>
+
+<aside class="tip">
+  <h4>請它列出「我要查核的宣稱」</h4>
+  <p>全文寫完後加一句：「把文中所有數字、因果說法和引言列成清單，各標出來自哪一份資料；找不到來源的也列出來。」你照清單核對，比從頭讀五遍不容易漏。清單是它列的，核對還是要回到原始資料。</p>
+</aside>
+
+<h2 id="s4"><span class="step-no">步驟 4</span>感謝信：名單留在自己電腦</h2>
+
+<p>阿哲不把捐款人名單貼進對話。他請 Claude 寫範本，姓名和金額的位置用 <code>{{姓名}}</code>、<code>{{金額}}</code> 這種預留欄位。寫好後回到自己的電腦做合併列印，也就是讓軟體依名單逐筆把姓名和金額填進同一封信。以 Word 搭配 Excel 名單為例，要先把 <code>{{姓名}}</code> 這些字換成 Word 的「合併欄位」，只打大括號不會自動帶入。這樣做，捐款人名單不用交給 Claude。</p>
+
+<figure class="prompt">
+  <figcaption>你可以這樣說</figcaption>
+  <pre>請幫我寫一封捐款感謝信的範本。
+
+對象：<mark>［定期捐款滿一年的個人捐款人］</mark>
+這筆捐款支持：<mark>［每週二、四中午的長輩共餐］</mark>
+一件具體、可查證的近況：<mark>［7 月 10 日的夏日共餐節在里民活動中心辦完］</mark>
+署名人：<mark>［秘書長 美玲］</mark>
+我們的語氣像這樣：<mark>［貼一兩段你們寫過、自己滿意的信，先刪掉姓名］</mark>
+
+要求：
+- 250 字以內。
+- 姓名和金額用 {{姓名}}、{{金額}}，不要自己填。
+- 只感謝，不再募款。
+- 不用「您的愛心點亮希望」這類套語。
+- 不加我沒提供的數字或成果。</pre>
+</figure>
+
+<figure class="reply">
+  <figcaption><span>Claude 的回應（節錄示意）</span></figcaption>
+  <div><p>{{姓名}}您好：<br>謝謝您這一年固定支持溪畔。您捐的 {{金額}}，用在每週二、四中午的長輩共餐。今年 7 月 10 日，我們也在里民活動中心辦了夏日共餐節……</p></div>
+</figure>
+
+<p>合併之後先寄一封給自己，再抽查十封。常見的錯是預留欄位沒換掉、金額對到別人，或一般捐款被謝成指定支持某個方案。</p>
+
+<h2 id="s5"><span class="step-no">步驟 5</span>定期捐款人更新：也要寫不順的事</h2>
+
+<p>定期捐款人每個月都在，值得知道得多一點。阿哲每季寄一次更新，裡面固定留一段給「這一季遇到的困難」。</p>
+
+<figure class="prompt">
+  <figcaption>你可以這樣說</figcaption>
+  <pre>請寫一封給定期捐款人的季更新，約 400 字。
+
+本季做了什麼：<mark>［列三件事］</mark>
+數字（附來源）：<mark>［例如：出席紀錄、問卷回收數］</mark>
+遇到的困難：<mark>［例如：七月颱風，長輩共餐停辦兩週］</mark>
+下一季要做：<mark>［一到兩件事］</mark>
+可以公開的場景：<mark>［你親眼看到、當事人同意分享的一個片段；沒有就寫「沒有」］</mark>
+
+結構：一個場景開頭，三件事，一個誠實的挑戰，最後感謝。
+不要誇大因果。資料沒有支持的話（例如「因為有你，他從此……」）不要寫。
+場景寫「沒有」時，用一件事實開頭，不要編故事。</pre>
+</figure>
+
+<aside class="concept" data-d="delegation">
+  <h4>人情味不要交出去</h4>
+  <p>委派是在決定哪些事給 AI、哪些事自己做。起草範本、調整長度、換一個開頭，交給它很合適。記得哪位阿姨每年中秋都送月餅來、打一通電話問候，這些是你的事。</p>
+  <p>官方的非營利課程寫得很直接：最好的情況下，AI 幫你排除雜事，讓你專注在手寫卡片、個別聯繫和與人相處；最糟的情況下，它把這種接觸自動化掉。</p>
+  <p>阿哲把省下來的下午拿去手寫五張卡片，寄給支持最久的五位捐款人。卡片上寫的事，只有他知道。</p>
+</aside>
+
+<aside class="realcase">
+  <h4>德州一家食物銀行怎麼寫感謝信</h4>
+  <p>美國德州的 Montgomery County Food Bank 有 46 名員工。執行長做了一個感謝信技能，輸入捐款人姓名、金額和首次捐款日，約一分鐘出草稿，他讀過一次才寄。同一份案例也寫到，含個資的捐款人紀錄不放進 Claude；案例沒有細說兩者的界線怎麼劃。本章用預留欄位，是比較保守的做法。</p>
+  <p class="src">來源：<a href="https://claude.com/customers/montgomery-county-food-bank">Anthropic 客戶案例</a>（數字為該組織自述）</p>
+</aside>
+
+<aside class="realcase">
+  <h4>每一封都由執行長看過</h4>
+  <p>美國的 ZERO Prostate Cancer 讓 Claude 依捐款人資料庫起草感謝信，執行長逐封審閱後才寄，不自動寄出。她受訪時表示，至少目前仍需要有人把關。</p>
+  <p class="src">來源：<a href="https://www.philanthropy.com/solutions/put-ai-to-work-on-your-donor-data-safely/">Chronicle of Philanthropy，2026-12-15</a>（媒體報導）</p>
+</aside>
+
+<h2 id="s6"><span class="step-no">步驟 6</span>故事裡的人，要寫得像個人</h2>
+
+<p>報告和信裡都會寫到服務對象。趕稿的時候很容易寫成「孤苦的長輩終於有熱飯可吃」。讀的人可能感動，當事人看到會不會難受？</p>
+
+<figure class="illus"><img src="assets/img/ch05-b.webp" alt="社區廚房裡，三位長輩和兩個小孩一起包水餃，阿嬤正在教小女孩怎麼摺，大家都在動手、在笑" loading="lazy" width="1536" height="1024"><figcaption>把人寫成有能力的行動者：阿嬤在教，孩子在學，每個人手上都有事。（AI 生成的示意插畫，非真實人物）</figcaption></figure>
+
+<figure class="prompt">
+  <figcaption>你可以這樣說</figcaption>
+  <pre>下面這段文字會放進<mark>［捐款人季更新］</mark>。請檢查它是不是把服務對象寫成無能、可憐、被拯救的人。
+1. 先逐句列出有問題的地方，說明為什麼。
+2. 再給一個修改版，讓當事人是行動的主體。
+不要增加原文沒有的事實，包括對話、心情和改變。
+
+&lt;原文&gt;<mark>［貼上段落，姓名已改為代稱］</mark>&lt;/原文&gt;</pre>
+</figure>
+
+<aside class="concept" data-d="discernment">
+  <h4>辨別也包含它怎麼寫人</h4>
+  <p>辨別是判斷 AI 給的東西好不好。數字對不對是一層；它把人寫成什麼樣子是另一層。句子可以每個事實都對，整段讀起來仍然只剩下缺乏和求助。</p>
+  <p>官方非營利課程有一個練習，要學員找出「以缺陷為出發點的框架」，也就是先從這個人缺什麼、哪裡不行講起。你可以請 Claude 幫忙找，最後由認識當事人的同事判斷。能讓當事人先看稿，就讓他看。</p>
+</aside>
+
+<aside class="pitfall">
+  <h4>同意要先問，故事不能造</h4>
+  <p>寫真實的人，要先取得當事人同意，講清楚用在哪裡、文字會不會經過 AI 工具整理、之後能不能撤回。不同意也不影響服務。兒童、少年和處境危險的成人，即使同意，也不要寫到認得出來；這是非營利外掛的技能指示裡採用的原則。涉及個案的段落，請先給柏翰這樣的社工看過。</p>
+  <p>把好幾個人的經歷混在一起寫，要在文首標明「綜合改寫，非特定個人」，也不要配真人照片。不要生成假的受助者見證或擬真照片。國際非營利聯盟 NetHope 的人道 AI 行為準則第 4 條明列：不用 AI 生成弱勢群體（包括兒童和方案參與者）的擬真照片或影片，拿去發布或募款。據媒體報導，英國 East Anglia 大學 2026 年的研究分析了 17 個組織的 171 張 AI 圖，貧窮主題約占三分之一，超過十分之一沒有標示為合成。</p>
+</aside>
+
+<h2 id="s7">用了 AI，要不要說</h2>
+
+<p>阿哲問：「這封信要不要註明用了 AI？」美玲的回答是，看讀的人會不會因為不知道而被誤導。下面是本站的建議，實際怎麼做依你們組織的守則決定。</p>
+
+<div class="table-wrap"><table>
+<thead><tr><th>情況</th><th>建議怎麼揭露</th></tr></thead>
+<tbody>
+<tr><th>潤稿、翻譯、排版、內部筆記</th><td>通常不必逐件標示，守則裡總述即可</td></tr>
+<tr><th>AI 起草、人改寫的對外文章與信件</th><td>在官網放一份 AI 使用說明</td></tr>
+<tr><th>AI 生成的圖像、聲音、影片</th><td>逐件標示</td></tr>
+<tr><th>自動回覆與聊天機器人</th><td>對話一開始就說明，並提供找真人的方式</td></tr>
+<tr><th>影響服務對象權益的建議</th><td>告知本人，並由合格的人負責</td></tr>
+</tbody>
+</table></div>
+
+<p>最後一列有一部分不只是建議。Anthropic 的使用政策要求，拿 Claude 提供會影響個人健康、法律權利、財務、生計、住房、教育或基本服務的建議與決定時，要有合格的人負責，當事人也要知道用了 AI。</p>
+
+<p>補助單位可能另有規定。台灣的補助本站未查到統一的 AI 揭露要求，所以每次都回頭讀簡章和契約，搜尋「AI」「生成式」，沒寫又拿不準就問窗口。</p>
+
+<aside class="concept" data-d="diligence">
+  <h4>透明審慎：讓需要知道的人知道</h4>
+  <p>審慎是對 AI 協作負責。其中的透明審慎，是向需要知情的人誠實說明 AI 做了什麼。官方 AI 流暢度課程提供一段「審慎聲明」範例，可以改成你們的版本：</p>
+  <p>「在創作這份[文件/專案/內容]的過程中，我與[AI 助手名稱]協作，協助完成[具體任務：草擬、研究、編輯等]。我確認所有由 AI 生成及共同創作的內容都經過徹底的審查與評估。最終產出準確反映了我的理解、專業知識與預期含義。雖然 AI 協助在此過程中發揮了重要作用，但我對內容、其準確性及其呈現方式承擔全部責任。此揭露是本著透明的精神所做出的，旨在承認 AI 在創作過程中所扮演的角色。」</p>
+  <p>聲明裡寫了「經過徹底的審查」，就要真的做到才能放。</p>
+</aside>
+
+<aside class="concept" data-d="diligence">
+  <h4>部署審慎：寄出去的字算你的</h4>
+  <p>部署審慎是對你分享出去的成果負責。信用你的名字寄、報告蓋協會的章，裡面每個數字和每句話就是你們的。收信的人不會接受「那是 AI 寫的」。</p>
+  <p>所以送出的那一下要由人按。怡君的報告由美玲看過才送件，阿哲的信在合併後抽查過才寄。</p>
+</aside>
+
+<h2 id="s8">信裡如果在募款，先看法規</h2>
+
+<p>感謝信只道謝最單純。一旦信件或貼文開始請人捐錢，就可能是勸募。</p>
+
+<aside class="pitfall">
+  <h4>公益勸募條例的幾個時間點</h4>
+  <ul>
+    <li><strong>第 6 條第 2 項：</strong>勸募團體向會員募集，或接受外界主動捐贈，也要開收據、定期公開徵信、依指定用途使用，並在年度終了後依期限報主管機關備查。這和下面要申請許可的勸募活動是不同情形。</li>
+    <li><strong>第 7 條：</strong>勸募團體發起勸募活動，要事先向主管機關申請許可。</li>
+    <li><strong>第 16 條：</strong>收受勸募所得財物要開立收據，載明勸募許可文號、捐贈人、金額或物品、捐贈日期。</li>
+    <li><strong>第 18 條：</strong>經許可的勸募活動，期滿翌日起 30 日內公告並公開徵信捐贈資料、所得與收支報告，報主管機關備查。</li>
+    <li><strong>第 20 條：</strong>募得財物的使用計畫執行完竣後 30 日內，使用情形經理事會或董事會通過後公告並公開徵信，連同成果報告、支出明細等報備查；有正當理由可申請延長，不超過 30 日。</li>
+  </ul>
+  <p>勸募許可文號由人提供，原樣照抄，不讓 AI 生成或補齊。以上只是入門整理，你們的活動適用哪些規定，請向主管機關或法律專業確認。</p>
+</aside>
+
+<h2 id="s9">同一套做法，還能用在哪裡</h2>
+
+<div class="cards">
+  <div class="card"><span class="tag">期中</span><h4>期中報告</h4><p>同一張對照表，期間只寫到目前為止，不推算全年。</p></div>
+  <div class="card"><span class="tag">理監事會</span><h4>年度成果摘要</h4><p>先出「原訂、實際、差異」表，原因欄由各方案負責人填。</p></div>
+  <div class="card"><span class="tag">志工</span><h4>年底感謝</h4><p>用預留欄位寫範本，再為每個人手寫一句只有你知道的事。</p></div>
+</div>
+
+<section class="try">
+  <h3>換你試試</h3>
+  <p>挑一個已經結束、資料不敏感的小活動：</p>
+  <ol>
+    <li>找出當時的預定目標和實際紀錄，用步驟 2 的提示做一張對照表。</li>
+    <li>對每個差異寫一句原因。寫不出來的，記下要去問誰。</li>
+    <li>寫一封有 <code>{{姓名}}</code> 欄位的感謝信範本，用兩筆假資料試一次合併列印。</li>
+    <li>挑一段寫到服務對象的舊文案，用步驟 6 的提示檢查。</li>
+  </ol>
+</section>
+
+<section class="takeaways">
+  <h2 id="s10">這一章帶走什麼</h2>
+  <ul>
+    <li>結案報告先出對照表。數字衝突兩個都列，差異原因由人查、由人寫。</li>
+    <li>感謝信用預留欄位起草，捐款人名單留在自己電腦。省下的時間拿去做人的工作。</li>
+    <li>寫人要看得到他的能力與行動。同意先問，不造見證，不生擬真照片。</li>
+    <li>揭露看讀者會不會被誤導；不論有沒有揭露，寄出的內容都由你負責。</li>
+    <li>信裡一旦請人捐錢，先確認勸募許可與公告期限。</li>
+  </ul>
+</section>
+
+<section class="sources">
+  <h2 id="s11">資料來源</h2>
+  <ol>
+    <li>Claude Academy，〈Find funders and report on grants with Claude for Nonprofits〉，<a href="https://academy.claude.com/tutorials/fundraising-with-claude-for-nonprofits">academy.claude.com/tutorials/fundraising-with-claude-for-nonprofits</a>（查詢日 2026-12-23）</li>
+    <li>Claude Academy，〈非營利組織的 AI 流暢度：整合〉，<a href="https://academy.claude.com/zh-TW/courses/ai-fluency-for-nonprofits/integration">academy.claude.com/zh-TW/…/integration</a>（查詢日 2026-12-23）</li>
+    <li>Claude Academy，〈非營利組織的 AI 流暢度：使用 AI 寫作〉，<a href="https://academy.claude.com/zh-TW/courses/ai-fluency-for-nonprofits/writing-with-ai">academy.claude.com/zh-TW/…/writing-with-ai</a>（查詢日 2026-12-23）</li>
+    <li>Claude Academy，〈AI 流暢度：深入了解審慎〉，<a href="https://academy.claude.com/zh-TW/courses/ai-fluency-framework-foundations/a-closer-look-at-diligence">academy.claude.com/zh-TW/…/a-closer-look-at-diligence</a>（查詢日 2026-12-23）</li>
+    <li>Anthropic，〈Usage Policy〉（高風險用途的要求），<a href="https://www.anthropic.com/legal/aup">anthropic.com/legal/aup</a>（查詢日 2026-12-23）</li>
+    <li>Anthropic，〈Montgomery County Food Bank〉客戶案例，<a href="https://claude.com/customers/montgomery-county-food-bank">claude.com/customers/montgomery-county-food-bank</a>（查詢日 2026-12-23）</li>
+    <li>Chronicle of Philanthropy，〈Put AI to work on your donor data safely〉，<a href="https://www.philanthropy.com/solutions/put-ai-to-work-on-your-donor-data-safely/">philanthropy.com</a>（查詢日 2026-12-23）</li>
+    <li>NetHope，〈Humanitarian AI Code of Conduct〉，<a href="https://nethope.org/toolkits/humanitarian-ai-code-of-conduct/">nethope.org/toolkits/humanitarian-ai-code-of-conduct</a>（全文需填表下載；查詢日 2026-12-23）</li>
+    <li>Civil Society，〈Rise in AI poverty porn hurting charity sector, research warns〉，<a href="https://www.civilsociety.co.uk/news/rise-in-ai-poverty-porn-hurting-charity-sector-research-warns.html">civilsociety.co.uk</a>（查詢日 2026-12-23）</li>
+    <li>全國法規資料庫，〈公益勸募條例〉，<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050138">law.moj.gov.tw</a>（查詢日 2026-12-23）</li>
+  </ol>
+</section>
+<nav class="pager" aria-label="上一章與下一章">
+<a class="prev" href="spreadsheet.html"><small>← 上一章</small><b>報名表與問卷：先過燈號</b></a>
+<a class="next" href="research.html"><small>下一章 →</small><b>查資料：每個來源都點開</b></a>
+</nav></article>
+<footer class="foot article">資料查詢日：2026-12-23。Claude 的功能、方案與價格變動很快，操作前請以官方頁面為準。文中的「溪畔協會」與人物是為了教學虛構的，提示範例可以自由複製、改寫。本站是非官方的教學整理，與 Anthropic 沒有隸屬關係；法規內容是入門說明，不是法律意見。插圖由 AI 生成。</footer>
+  </main>
+</div>
+<script src="assets/app.js?v=2026-12-23"></script>
+</body>
+</html>
